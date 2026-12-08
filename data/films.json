@@ -1,619 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:43:30+00:00",
+  "generated_at": "2026-12-08T16:16:54+00:00",
   "films": [
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:07",
-      "title": "10.000 A.C.",
-      "channel": "20",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 5.5,
-      "director": "Roland Emmerich",
-      "tmdb_url": "https://www.themoviedb.org/movie/7840"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:07",
-      "title": "Una bugia di troppo",
-      "channel": "27 TWENTYSEVEN",
-      "not_found": false,
-      "streaming": [
-        "Infinity Selection Amazon Channel"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Timvision",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Timvision",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.1,
-      "director": "Brian Robbins",
-      "tmdb_url": "https://www.themoviedb.org/movie/72358"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:10",
-      "title": "My Best Friend's Christmas",
-      "channel": "LA5",
-      "not_found": false,
-      "streaming": [
-        "Dreamers And Love Amazon Channel"
-      ],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟠Available on platforms",
-      "rating": 5.7,
-      "director": "Jake Helgren",
-      "tmdb_url": "https://www.themoviedb.org/movie/649520"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:10",
-      "title": "Passione ribelle",
-      "channel": "RAI MOVIE",
-      "not_found": false,
-      "streaming": [
-        "Netflix"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 5.7,
-      "director": "Billy Bob Thornton",
-      "tmdb_url": "https://www.themoviedb.org/movie/21355"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:15",
-      "title": "Attacco a Mumbai - Una vera storia di coraggio",
-      "channel": "IRIS",
-      "not_found": false,
-      "streaming": [
-        "Amazon Prime Video",
-        "Timvision",
-        "Amazon Prime Video with Ads"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 7.5,
-      "director": "Anthony Maras",
-      "tmdb_url": "https://www.themoviedb.org/movie/416144"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:15",
-      "title": "Gattaca - La porta dell'universo",
-      "channel": "LA7 CINEMA",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 7.6,
-      "director": "Andrew Niccol",
-      "tmdb_url": "https://www.themoviedb.org/movie/782"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:15",
-      "title": "Sette anni in Tibet",
-      "channel": "CIELO",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 7.2,
-      "director": "Jean-Jacques Annaud",
-      "tmdb_url": "https://www.themoviedb.org/movie/978"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:19",
-      "title": "Werewolves",
-      "channel": "RAI 4",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 5.7,
-      "director": "Steven C. Miller",
-      "tmdb_url": "https://www.themoviedb.org/movie/970450"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:20",
-      "title": "Il Natale di Mrs. Miracle",
-      "channel": "RAI PREMIUM",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 6.6,
-      "director": "Ruby J. Munro",
-      "tmdb_url": "https://www.themoviedb.org/movie/877690"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:20",
-      "title": "Uno Rosso",
-      "channel": "RAI 2",
-      "not_found": false,
-      "streaming": [
-        "Amazon Prime Video",
-        "Timvision",
-        "Amazon Prime Video with Ads"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.9,
-      "director": "Jake Kasdan",
-      "tmdb_url": "https://www.themoviedb.org/movie/845781"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:22",
-      "title": "La notte del 12",
-      "channel": "RAI 5",
-      "not_found": false,
-      "streaming": [
-        "MYmovies One"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI",
-        "CG TV STREAMING"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.9,
-      "director": "Dominik Moll",
-      "tmdb_url": "https://www.themoviedb.org/movie/925102"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:26",
-      "title": "Black Site – La tana del lupo",
-      "channel": "ITALIA 1",
-      "not_found": false,
-      "streaming": [
-        "Now TV",
-        "Infinity Selection Amazon Channel",
-        "Anni Duemila Amazon Channel"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.0,
-      "director": "Sophia Banks",
-      "tmdb_url": "https://www.themoviedb.org/movie/848123"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "21:30",
-      "title": "Maria",
-      "channel": "RAI 1",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 6.5,
-      "director": "Pablo Larraín",
-      "tmdb_url": "https://www.themoviedb.org/movie/1038263"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "22:12",
-      "title": "Il miracolo di Fatima",
-      "channel": "TV2000",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 7.8,
-      "director": "Jorge Paixão da Costa",
-      "tmdb_url": "https://www.themoviedb.org/movie/449393"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "22:48",
-      "title": "Fred Claus - Un fratello sotto l'albero",
-      "channel": "27 TWENTYSEVEN",
-      "not_found": false,
-      "streaming": [
-        "Netflix",
-        "Disney Plus",
-        "Timvision"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 5.9,
-      "director": "David Dobkin",
-      "tmdb_url": "https://www.themoviedb.org/movie/5375"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "22:51",
-      "title": "Predator 2",
-      "channel": "RAI 4",
-      "not_found": false,
-      "streaming": [
-        "Disney Plus",
-        "Timvision"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.3,
-      "director": "Stephen Hopkins",
-      "tmdb_url": "https://www.themoviedb.org/movie/169"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "22:57",
-      "title": "Ritorno ad Aurora: Un Natale speciale",
-      "channel": "LA5",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 6.4,
-      "director": "Jonathan Wright",
-      "tmdb_url": "https://www.themoviedb.org/movie/550079"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:01",
-      "title": "The Plane",
-      "channel": "20",
-      "not_found": false,
-      "streaming": [
-        "Sky Go",
-        "Timvision",
-        "Now TV",
-        "Action Zone Amazon Channel"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.9,
-      "director": "Jean-François Richet",
-      "tmdb_url": "https://www.themoviedb.org/movie/646389"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:05",
-      "title": "Perfect Stranger",
-      "channel": "LA7",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 5.8,
-      "director": "James Foley",
-      "tmdb_url": "https://www.themoviedb.org/movie/7183"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:10",
-      "title": "The Missing",
-      "channel": "RAI MOVIE",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 6.3,
-      "director": "Ron Howard",
-      "tmdb_url": "https://www.themoviedb.org/movie/12146"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:13",
-      "title": "Black Box - La scatola nera",
-      "channel": "RAI 5",
-      "not_found": false,
-      "streaming": [
-        "Amazon Prime Video",
-        "Timvision",
-        "Amazon Prime Video with Ads"
-      ],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟠Available on platforms",
-      "rating": 7.3,
-      "director": "Yann Gozlan",
-      "tmdb_url": "https://www.themoviedb.org/movie/663260"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:14",
-      "title": "From Paris with Love",
-      "channel": "ITALIA 1",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Timvision",
-        "Rakuten TV"
-      ],
-      "rent": [
-        "Timvision",
-        "Rakuten TV"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 6.5,
-      "director": "Pierre Morel",
-      "tmdb_url": "https://www.themoviedb.org/movie/26389"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:15",
-      "title": "Ultracorpi - L'invasione continua",
-      "channel": "LA7 CINEMA",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [
-        "Amazon Video",
-        "CHILI"
-      ],
-      "rent": [
-        "Amazon Video",
-        "CHILI"
-      ],
-      "availability": "🔵Pay only",
-      "rating": 6.2,
-      "director": "Abel Ferrara",
-      "tmdb_url": "https://www.themoviedb.org/movie/4722"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:39",
-      "title": "Midway",
-      "channel": "IRIS",
-      "not_found": false,
-      "streaming": [
-        "Netflix",
-        "Amazon Prime Video",
-        "Timvision",
-        "Amazon Prime Video with Ads"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Timvision",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 7.1,
-      "director": "Roland Emmerich",
-      "tmdb_url": "https://www.themoviedb.org/movie/522162"
-    },
-    {
-      "day": "Lun",
-      "number": "7",
-      "date": "Lun 7",
-      "time": "23:45",
-      "title": "Rogue - Il solitario",
-      "channel": "CIELO",
-      "not_found": false,
-      "streaming": [
-        "Netflix"
-      ],
-      "purchase": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "rent": [
-        "Apple TV Store",
-        "Rakuten TV",
-        "Amazon Video"
-      ],
-      "availability": "🟠Available on platforms",
-      "rating": 6.4,
-      "director": "Philip G. Atwell",
-      "tmdb_url": "https://www.themoviedb.org/movie/10431"
-    },
     {
       "day": "Mar",
       "number": "8",
@@ -636,6 +23,22 @@
       "rating": 4.7,
       "director": "Federico Marsicano",
       "tmdb_url": "https://www.themoviedb.org/movie/425700"
+    },
+    {
+      "day": "Mar",
+      "number": "8",
+      "date": "Mar 8",
+      "time": "21:03",
+      "title": "Bernadette",
+      "channel": "TV2000",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 7.1,
+      "director": "Henry King",
+      "tmdb_url": "https://www.themoviedb.org/movie/43516"
     },
     {
       "day": "Mar",
@@ -668,22 +71,6 @@
       "rating": 7.9,
       "director": "James McTeigue",
       "tmdb_url": "https://www.themoviedb.org/movie/752"
-    },
-    {
-      "day": "Mar",
-      "number": "8",
-      "date": "Mar 8",
-      "time": "21:09",
-      "title": "Bernadette",
-      "channel": "TV2000",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 7.1,
-      "director": "Henry King",
-      "tmdb_url": "https://www.themoviedb.org/movie/43516"
     },
     {
       "day": "Mar",
@@ -840,7 +227,7 @@
       "purchase": [],
       "rent": [],
       "availability": "🟠Available on platforms",
-      "rating": 7.5,
+      "rating": 7.4,
       "director": "Mariano Barroso",
       "tmdb_url": "https://www.themoviedb.org/movie/1506401"
     },
@@ -1077,7 +464,7 @@
       "day": "Mar",
       "number": "8",
       "date": "Mar 8",
-      "time": "23:10",
+      "time": "23:05",
       "title": "I misteri di Murdoch - A casa per le feste",
       "channel": "GIALLO",
       "not_found": true,
@@ -1190,6 +577,22 @@
       "day": "Mar",
       "number": "8",
       "date": "Mar 8",
+      "time": "23:38",
+      "title": "Saluti da Marte",
+      "channel": "TV2000",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 6.7,
+      "director": "Sarah Winkenstette",
+      "tmdb_url": "https://www.themoviedb.org/movie/1299568"
+    },
+    {
+      "day": "Mar",
+      "number": "8",
+      "date": "Mar 8",
       "time": "23:45",
       "title": "Gli agnelli possono pascolare in pace",
       "channel": "RAI 5",
@@ -1213,22 +616,6 @@
       "day": "Mar",
       "number": "8",
       "date": "Mar 8",
-      "time": "23:47",
-      "title": "Saluti da Marte",
-      "channel": "TV2000",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 6.7,
-      "director": "Sarah Winkenstette",
-      "tmdb_url": "https://www.themoviedb.org/movie/1299568"
-    },
-    {
-      "day": "Mar",
-      "number": "8",
-      "date": "Mar 8",
       "time": "23:54",
       "title": "Bumblebee",
       "channel": "ITALIA 1",
@@ -1245,7 +632,6 @@
         "Apple TV Store",
         "Timvision",
         "Rakuten TV",
-        "Amazon Video",
         "CHILI"
       ],
       "rent": [
@@ -1682,7 +1068,7 @@
         "Amazon Video"
       ],
       "availability": "🔵Pay only",
-      "rating": 6.4,
+      "rating": 6.5,
       "director": "Antonio Padovan",
       "tmdb_url": "https://www.themoviedb.org/movie/1466464"
     },
@@ -1917,7 +1303,7 @@
       "day": "Mer",
       "number": "9",
       "date": "Mer 9",
-      "time": "23:58",
+      "time": "23:55",
       "title": "Silent Revolution",
       "channel": "TV2000",
       "not_found": false,
@@ -2507,7 +1893,7 @@
       "day": "Gio",
       "number": "10",
       "date": "Gio 10",
-      "time": "23:48",
+      "time": "23:49",
       "title": "Borrowed Time: L'ultima decade di John Lennon",
       "channel": "RAI 5",
       "not_found": false,
@@ -2879,6 +2265,7 @@
       "channel": "CIELO",
       "not_found": false,
       "streaming": [
+        "Sky Go",
         "Now TV"
       ],
       "purchase": [],
@@ -2958,7 +2345,8 @@
       "not_found": false,
       "streaming": [
         "Disney Plus",
-        "Timvision"
+        "Timvision",
+        "HBO Max Amazon Channel"
       ],
       "purchase": [
         "Apple TV Store",
@@ -3240,7 +2628,7 @@
       "rent": [],
       "availability": "🟢Only on TV",
       "rating": 6.5,
-      "director": "Thilo Rothkirch, Piet De Rycker",
+      "director": "Piet De Rycker, Thilo Rothkirch",
       "tmdb_url": "https://www.themoviedb.org/movie/12697"
     },
     {
@@ -3690,7 +3078,7 @@
       "purchase": [],
       "rent": [],
       "availability": "🟠Available on platforms",
-      "rating": 7.5,
+      "rating": 7.4,
       "director": "Mariano Barroso",
       "tmdb_url": "https://www.themoviedb.org/movie/1506401"
     },
@@ -3930,7 +3318,7 @@
       "day": "Dom",
       "number": "13",
       "date": "Dom 13",
-      "time": "20:51",
+      "time": "20:34",
       "title": "'o Re",
       "channel": "RAI 5",
       "not_found": false,
@@ -4343,7 +3731,7 @@
       ],
       "availability": "🟠Available on platforms",
       "rating": 4.0,
-      "director": "Giacomo Poretti, Giovanni Storti, Aldo Baglio, Morgan Bertacca",
+      "director": "Aldo Baglio, Giacomo Poretti, Morgan Bertacca, Giovanni Storti",
       "tmdb_url": "https://www.themoviedb.org/movie/419507"
     },
     {
@@ -4811,7 +4199,7 @@
       "day": "Lun",
       "number": "14",
       "date": "Lun 14",
-      "time": "22:11",
+      "time": "22:03",
       "title": "Fairytale - Una fiaba",
       "channel": "RAI 5",
       "not_found": false,
@@ -4887,6 +4275,22 @@
       "day": "Lun",
       "number": "14",
       "date": "Lun 14",
+      "time": "23:19",
+      "title": "Little Satchmo, la figlia segreta di Louis Armstrong",
+      "channel": "RAI 5",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 3.0,
+      "director": "John Alexander",
+      "tmdb_url": "https://www.themoviedb.org/movie/897470"
+    },
+    {
+      "day": "Lun",
+      "number": "14",
+      "date": "Lun 14",
       "time": "23:24",
       "title": "12 Giorni di regali",
       "channel": "LA5",
@@ -4935,22 +4339,6 @@
       "rating": 6.2,
       "director": "Simone Godano",
       "tmdb_url": "https://www.themoviedb.org/movie/575568"
-    },
-    {
-      "day": "Lun",
-      "number": "14",
-      "date": "Lun 14",
-      "time": "23:27",
-      "title": "Little Satchmo, la figlia segreta di Louis Armstrong",
-      "channel": "RAI 5",
-      "not_found": false,
-      "streaming": [],
-      "purchase": [],
-      "rent": [],
-      "availability": "🟢Only on TV",
-      "rating": 3.0,
-      "director": "John Alexander",
-      "tmdb_url": "https://www.themoviedb.org/movie/897470"
     },
     {
       "day": "Lun",
@@ -5106,6 +4494,623 @@
       "rating": 7.0,
       "director": "Caroline Fourest",
       "tmdb_url": "https://www.themoviedb.org/movie/618326"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "20:44",
+      "title": "Bones and All",
+      "channel": "RAI 5",
+      "not_found": false,
+      "streaming": [
+        "Amazon Prime Video",
+        "Sky Go",
+        "Now TV",
+        "HBO Max Amazon Channel",
+        "HBO Max",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI",
+        "CG TV STREAMING"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 7.0,
+      "director": "Luca Guadagnino",
+      "tmdb_url": "https://www.themoviedb.org/movie/791177"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:00",
+      "title": "Matrimonio a Parigi",
+      "channel": "CINE34",
+      "not_found": false,
+      "streaming": [
+        "Infinity Selection Amazon Channel"
+      ],
+      "purchase": [
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 4.6,
+      "director": "Claudio Risi",
+      "tmdb_url": "https://www.themoviedb.org/movie/76999"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:07",
+      "title": "Il professore matto",
+      "channel": "27 TWENTYSEVEN",
+      "not_found": false,
+      "streaming": [
+        "Netflix"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 5.6,
+      "director": "Tom Shadyac",
+      "tmdb_url": "https://www.themoviedb.org/movie/9327"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:08",
+      "title": "Le ragazze dei quartieri alti",
+      "channel": "TV2000",
+      "not_found": false,
+      "streaming": [
+        "MGM Plus Amazon Channel"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 7.1,
+      "director": "Boaz Yakin",
+      "tmdb_url": "https://www.themoviedb.org/movie/14926"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:10",
+      "title": "La guerra di domani",
+      "channel": "20",
+      "not_found": false,
+      "streaming": [
+        "Amazon Prime Video",
+        "Timvision",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟠Available on platforms",
+      "rating": 7.5,
+      "director": "Chris McKay",
+      "tmdb_url": "https://www.themoviedb.org/movie/588228"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:10",
+      "title": "Ted 2",
+      "channel": "ITALIA 2",
+      "not_found": false,
+      "streaming": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Timvision",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.3,
+      "director": "Seth MacFarlane",
+      "tmdb_url": "https://www.themoviedb.org/movie/214756"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:10",
+      "title": "Un fantastico via vai",
+      "channel": "RAI MOVIE",
+      "not_found": false,
+      "streaming": [
+        "Amazon Prime Video",
+        "Timvision",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.0,
+      "director": "Leonardo Pieraccioni",
+      "tmdb_url": "https://www.themoviedb.org/movie/243442"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:12",
+      "title": "Quel maledetto colpo al Rio Grande Express",
+      "channel": "IRIS",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [
+        "Timvision",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Timvision",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🔵Pay only",
+      "rating": 6.3,
+      "director": "Burt Kennedy",
+      "tmdb_url": "https://www.themoviedb.org/movie/40682"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:15",
+      "title": "Last Christmas",
+      "channel": "LA5",
+      "not_found": false,
+      "streaming": [
+        "Amazon Prime Video",
+        "Sky Go",
+        "Timvision",
+        "Now TV",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 7.2,
+      "director": "Paul Feig",
+      "tmdb_url": "https://www.themoviedb.org/movie/549053"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:20",
+      "title": "Hit Man - Killer per caso",
+      "channel": "RAI 4",
+      "not_found": false,
+      "streaming": [
+        "Timvision"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.8,
+      "director": "Richard Linklater",
+      "tmdb_url": "https://www.themoviedb.org/movie/974635"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:20",
+      "title": "Natale a Nantucket",
+      "channel": "RAI PREMIUM",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 6.3,
+      "director": "Kirsten Hansen",
+      "tmdb_url": "https://www.themoviedb.org/movie/874122"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:20",
+      "title": "Storia di una leggenda: Pininfarina",
+      "channel": "ITALIANA",
+      "not_found": true,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "⚪Not found on TMDB",
+      "rating": null,
+      "director": null,
+      "tmdb_url": ""
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "21:25",
+      "title": "Innocenti bugie",
+      "channel": "LA7 CINEMA",
+      "not_found": false,
+      "streaming": [
+        "Disney Plus"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.2,
+      "director": "James Mangold",
+      "tmdb_url": "https://www.themoviedb.org/movie/37834"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "22:45",
+      "title": "Nuovo Cinema Paradiso",
+      "channel": "RAI MOVIE",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 8.4,
+      "director": "Giuseppe Tornatore",
+      "tmdb_url": "https://www.themoviedb.org/movie/11216"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "22:55",
+      "title": "Natale ai Caraibi",
+      "channel": "RAI PREMIUM",
+      "not_found": false,
+      "streaming": [
+        "Infinity Selection Amazon Channel"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 4.6,
+      "director": "Neri Parenti",
+      "tmdb_url": "https://www.themoviedb.org/movie/372822"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "22:59",
+      "title": "Elf - Un elfo di nome Buddy",
+      "channel": "27 TWENTYSEVEN",
+      "not_found": false,
+      "streaming": [
+        "Amazon Prime Video",
+        "Disney Plus",
+        "Timvision",
+        "Amazon Prime Video with Ads"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.7,
+      "director": "Jon Favreau",
+      "tmdb_url": "https://www.themoviedb.org/movie/10719"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "22:59",
+      "title": "Il ritorno del Monnezza",
+      "channel": "CINE34",
+      "not_found": false,
+      "streaming": [
+        "Cine Comico Amazon Channel"
+      ],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟠Available on platforms",
+      "rating": 4.3,
+      "director": "Carlo Vanzina",
+      "tmdb_url": "https://www.themoviedb.org/movie/62466"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:05",
+      "title": "Operazione: Raqqa",
+      "channel": "RAI 4",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video"
+      ],
+      "availability": "🔵Pay only",
+      "rating": 5.8,
+      "director": "Gerardo Herrero",
+      "tmdb_url": "https://www.themoviedb.org/movie/1239481"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:09",
+      "title": "Il giorno dello sciacallo",
+      "channel": "IRIS",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🔵Pay only",
+      "rating": 7.5,
+      "director": "Fred Zinnemann",
+      "tmdb_url": "https://www.themoviedb.org/movie/4909"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:20",
+      "title": "Peaceful",
+      "channel": "TV2000",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 7.5,
+      "director": "Victor Salva",
+      "tmdb_url": "https://www.themoviedb.org/movie/13689"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:22",
+      "title": "Body Odyssey",
+      "channel": "RAI 5",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [],
+      "rent": [],
+      "availability": "🟢Only on TV",
+      "rating": 3.3,
+      "director": "Grazia Tricarico",
+      "tmdb_url": "https://www.themoviedb.org/movie/1188405"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:25",
+      "title": "In Her Shoes - Se fossi lei",
+      "channel": "LA7 CINEMA",
+      "not_found": false,
+      "streaming": [
+        "Disney Plus",
+        "Timvision"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Amazon Video"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Amazon Video"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.2,
+      "director": "Curtis Hanson",
+      "tmdb_url": "https://www.themoviedb.org/movie/11931"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:30",
+      "title": "Ella Enchanted - Il magico mondo di Ella",
+      "channel": "LA5",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🔵Pay only",
+      "rating": 6.5,
+      "director": "Tommy O'Haver",
+      "tmdb_url": "https://www.themoviedb.org/movie/14442"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:53",
+      "title": "Van Helsing",
+      "channel": "ITALIA 1",
+      "not_found": false,
+      "streaming": [],
+      "purchase": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🔵Pay only",
+      "rating": 6.4,
+      "director": "Stephen Sommers",
+      "tmdb_url": "https://www.themoviedb.org/movie/7131"
+    },
+    {
+      "day": "Mar",
+      "number": "15",
+      "date": "Mar 15",
+      "time": "23:59",
+      "title": "Baywatch",
+      "channel": "20",
+      "not_found": false,
+      "streaming": [
+        "Netflix"
+      ],
+      "purchase": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "CHILI"
+      ],
+      "rent": [
+        "Apple TV Store",
+        "Timvision",
+        "Rakuten TV",
+        "Amazon Video",
+        "CHILI"
+      ],
+      "availability": "🟠Available on platforms",
+      "rating": 6.1,
+      "director": "Seth Gordon",
+      "tmdb_url": "https://www.themoviedb.org/movie/339846"
     }
   ]
 }
